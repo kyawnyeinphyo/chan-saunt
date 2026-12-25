@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1c0e07">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>ခြံစောင့်</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-ZI_tQgR4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BWDidIy9.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<canvas id="over"></canvas>
+<div id="hud">
+  <section class="clock">
+    <div id="dial"><canvas id="wheel"></canvas><canvas id="frame"></canvas></div>
+    <b class="dayname" id="dayno"></b>
+    <span class="wood" id="phase"></span>
+    <button type="button" id="skip" title="ညကို စောစောစ (N)">ညစမယ်</button>
+  </section>
+  <section class="right">
+    <div id="res"></div>
+    <div id="trust" title="တောရဲ့ယုံကြည်မှု"><img id="leaf" alt=""><div class="bar"><s id="trustbar"></s><i></i></div></div>
+    <div class="tools"><button type="button" id="book" title="မှတ်တမ်း (J)" aria-label="မှတ်တမ်း"><img alt=""></button><button type="button" id="menu" title="ခဏရပ် (Esc)" aria-label="ခဏရပ်"><u></u></button></div>
+    <section id="quests"></section>
+  </section>
+  <section class="vitals"><div id="me"><img alt=""></div><div class="meters"><div><img id="i-hp" alt="ကိုယ်"><div class="bar hp"><s id="hpbar"></s></div></div><div><img id="i-house" alt="အိမ်"><div class="bar house"><s id="housebar"></s></div></div><div id="treerow" hidden><img id="i-tree" alt="ပိတောက်ပင်"><div class="bar tree"><s id="treebar"></s></div></div></div></section>
+  <section class="dock"><div id="sub" hidden></div><div id="belt"></div></section>
+  <div id="stick" aria-hidden="true"><div id="knob"></div></div>
+  <button type="button" id="act"><img alt=""></button>
+  <button type="button" id="prompt" hidden></button>
+</div>
+<div id="toasts" role="status"></div>
+<div id="modals"></div>
+<div id="load"><h1>ခြံစောင့်</h1><p>ခြံကို ပြင်ဆင်နေတယ်...</p></div>
+</body>
+</html>
